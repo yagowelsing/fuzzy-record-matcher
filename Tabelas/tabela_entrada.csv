@@ -1,0 +1,31 @@
+﻿data,fabricante,modelo,codigo_barras,nome_produto,nacionalidade,categoria,unidade_embalagem,peso_volume,quantidade_por_fardo
+2025-02-17,Ype Industria,Padrao,3192544992070,Isqueiro Descartavel a Gas,Uruguai,Limpeza,Caixa,2000g,30
+2026-04-24,Bauducco,Linha Premium,1672326865635,500g rosquinha,Estados Unidos,Padaria,Unidade,5000ml,1
+2026-01-17,Ambev,Linha Regular,,"refrigerante guarana sabor pessego guarana antarctica 2,5l",Chile,Bebidas,Pote,200g,24
+2026-04-21,Panco Alimentos,Edicao Especial,7183417047187,Rede de Dormir Algodao Cru,Estados Unidos,Padaria,Fardo,300g,1
+2026-06-09,Nestle Brasil,Linha Regular,1311440242646,cream biscoito cracker 170g,Argentina,Alimentos,Garrafa,1000ml,30
+2026-01-06,Piracanjuba,Linha Economica,,Leite Integral 170g,Argentina,Laticinios,Saco,250g,1
+2026-03-19,Scala Plasticos,Edicao Especial,,100l rodo,Chile,Limpeza Domestica Utensilios,Saco,600ml,30
+2026-04-23,Piracanjuba,Edicao Especial,7412154728038,requeijao cremoso com sal italac 500g,Estados Unidos,Laticinios,Pacote,5000g,24
+2026-01-09,Heineken Brasil,Linha Regular,,Agua Mineral Sabor Coca-Cola 350ml,Argentina,Bebidas,Unidade,300ml,6
+2025-02-25,Vigor Alimentos,Linha Premium,0146201684934,ricota piracanjuba light 800g,Brasil,Laticinios,Fardo,250g,12
+2025-04-01,Camil Alimentos,Linha Economica,1931417058649,acucar zero tomate extrato 300g,Argentina,Alimentos,Unidade,1000g,1
+2026-03-05,Pullman,Linha Regular,3186091390996,Wickbold Pao Frances 300g,Brasil,Padaria,Pacote,100g,12
+2025-11-09,Vigor Alimentos,Padrao,3478245040008,tradicional qualy,Chile,Laticinios,Pacote,1000ml,6
+2025-05-09,Heineken Brasil,Padrao,,Suco de Zero Acucar Bonafont 1L,Chile,Bebidas,Pote,2000g,20
+2026-01-04,Nestle Brasil,Linha Premium,,Palito de Fosforo Caixa com 40un,Chile,Alimentos,Saco,2000ml,1
+2026-03-07,Scala Plasticos,Padrao,,Rodo Multiuso 20un,Argentina,Limpeza Domestica Utensilios,Garrafa,250g,20
+2025-05-01,Wickbold,Padrao,6252760189555,Wickbold Pao Light 6un,Chile,Padaria,Fardo,1500ml,1
+2025-12-31,Bauducco,Linha Premium,8885393363387,Bolo Pronto Orig Seven Boys 500g,Estados Unidos,Padaria,Pote,100g,12
+2026-06-21,Bauducco,Padrao,,Isqueiro Descartavel a Gas,Chile,Padaria,Saco,100g,1
+2025-03-05,Coca-Cola Brasil,Linha Economica,8887180334018,seco tinto neck 1l lipton,Uruguai,Bebidas,Garrafa,100g,20
+2025-04-18,Ype Industria,Edicao Especial,7800837407188,Vassoura de Piacava Reforcada,Brasil,Limpeza,Pote,1000g,30
+2025-02-12,Wyda Industria,Edicao Especial,0443198296572,Carvao Vegetal para Churrasco 3kg,Estados Unidos,Limpeza Domestica Utensilios,Pote,1500g,1
+2026-07-17,Pullman,Linha Economica,2684656321223,pao frances pullman 8un,Paraguai,Padaria,Pacote,100ml,24
+2025-02-19,Procter & Gamble,Linha Regular,,Fralda Descartavel Anti-Caspa Nivea 500ml,Chile,Higiene,Unidade,500g,24
+2026-03-21,Danone Brasil,Linha Premium,,iogurte grego parmalat sem sal 500g,Argentina,Laticinios,Unidade,350g,12
+2025-08-29,Heineken Brasil,Linha Premium,,Papel Crepom Colorido 48cm,Argentina,Bebidas,Pote,2000ml,20
+2026-06-04,Piracanjuba,Linha Premium,8483726167513,requeijao tradicional italac,Uruguai,Laticinios,Unidade,300ml,1
+2026-02-15,Wyda Industria,Linha Regular,3137215901092,Guardanapo de Papel Resistente 2un,Chile,Limpeza Domestica Utensilios,Unidade,500g,1
+2025-03-28,Nestle Brasil,Linha Regular,6372651676122,maionese extra forte royal 2kg,Argentina,Alimentos,Unidade,250ml,30
+2026-07-15,Ype Industria,Linha Economica,3043520561748,Papel Crepom Colorido 48cm,Paraguai,Limpeza,Pacote,300g,1
